@@ -1,0 +1,14 @@
+{
+  "estavel": {
+    "versao": "0.17.0",
+    "data": "2026-12-07",
+    "rbz": "https://raw.githubusercontent.com/marcenariaeb/espaco-marceneiro-atualizacoes/main/espaco_marceneiro_0.17.0.rbz",
+    "novidades": "Tamponamento em aba própria (simplificado ou editor avançado peça por peça), puxadores com posição, orientação e furação, puxadores em segundo plano e atualização pela internet."
+  },
+  "teste": {
+    "versao": "0.17.0",
+    "data": "2026-12-07",
+    "rbz": "https://raw.githubusercontent.com/marcenariaeb/espaco-marceneiro-atualizacoes/main/espaco_marceneiro_0.17.0.rbz",
+    "novidades": "Versão para o grupo de testes."
+  }
+}
